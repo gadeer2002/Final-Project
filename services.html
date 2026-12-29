@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Design services by Ghadeer: photo retouching, background manipulation, photo editing, digital composition and color grading.">
+    <title>Services | Ghadeer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-services">
+
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="index.html" class="logo"><span>Gh</span>adeer</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="aboutme.html">About</a>
+                <a href="services.html" class="active" aria-current="page">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="services-title">
+            <h1>Our Services</h1>
+
+            <div class="search-box">
+                <input type="search" id="service-search" placeholder="Search services..." aria-label="Search services" autocomplete="off">
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter services">
+                <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-btn" data-filter="retouching" aria-pressed="false">Retouching</button>
+                <button type="button" class="filter-btn" data-filter="editing" aria-pressed="false">Editing</button>
+            </div>
+            <p class="filter-count" id="filter-count" aria-live="polite">Showing 6 services</p>
+        </section>
+
+        <section class="services-cards">
+            <article class="card" data-category="retouching">
+                <figure>
+                    <img src="imgs/22.jpg" alt="Photo Retouching" loading="lazy">
+                    <figcaption>
+                        <h3>Photo Retouching</h3>
+                        <p>Professional skin smoothing, blemish removal, and detail enhancement for portraits.</p>
+                    </figcaption>
+                </figure>
+                <button type="button" class="card-btn">View details</button>
+            </article>
+            <article class="card" data-category="editing">
+                <figure>
+                    <img src="imgs/21.jpg" alt="Background Manipulation" loading="lazy">
+                    <figcaption>
+                        <h3>Background Manipulation</h3>
+                        <p>Advanced background replacement, blur effects, and environment integration.</p>
+                    </figcaption>
+                </figure>
+                <button type="button" class="card-btn">View details</button>
+            </article>
+            <article class="card" data-category="editing">
+                <figure>
+                    <img src="imgs/20.jpg" alt="Basic Photo Editing" loading="lazy">
+                    <figcaption>
+                        <h3>Basic Photo Editing</h3>
+                        <p>Professional photo correction including color grading, background removal, and object enhancement.</p>
+                    </figcaption>
+                </figure>
+                <button type="button" class="card-btn">View details</button>
+            </article>
+            <article class="card" data-category="retouching">
+                <figure>
+                    <img src="imgs/24.jpg" alt="Advanced Retouching" loading="lazy">
+                    <figcaption>
+                        <h3>Advanced Retouching</h3>
+                        <p>High-end retouching services for portraits, product photos, and commercial advertising campaigns.</p>
+                    </figcaption>
+                </figure>
+                <button type="button" class="card-btn">View details</button>
+            </article>
+            <article class="card" data-category="editing">
+                <figure>
+                    <img src="imgs/30.jpg" alt="Digital Composition" loading="lazy">
+                    <figcaption>
+                        <h3>Digital Composition</h3>
+                        <p>Creating complex visual compositions by merging multiple elements seamlessly.</p>
+                    </figcaption>
+                </figure>
+                <button type="button" class="card-btn">View details</button>
+            </article>
+            <article class="card" data-category="editing">
+                <figure>
+                    <img src="imgs/40.jpg" alt="Color Grading" loading="lazy">
+                    <figcaption>
+                        <h3>Color Grading</h3>
+                        <p>Advanced color correction and cinematic tone adjustments for visual media.</p>
+                    </figcaption>
+                </figure>
+                <button type="button" class="card-btn">View details</button>
+            </article>
+        </section>
+
+        <p class="empty-msg" id="empty-msg" hidden>No services match your search. Try another word.</p>
+    </main>
+
+    <dialog class="service-dialog" id="service-dialog" aria-labelledby="dialog-title">
+        <button type="button" class="dialog-close" aria-label="Close">✕</button>
+        <img id="dialog-img" src="imgs/22.jpg" alt="">
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-text"></p>
+        <a href="contact.html" class="btn" id="dialog-request">Request this service</a>
+    </dialog>
+
+    <footer class="site-footer">
+        <p class="university-name">&copy; Alaqsa University: 2026 Ghadeer Al-Saedi</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <img src="imgs/fas.png" alt="Facebook">
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <img src="imgs/youtuoe.png" alt="YouTube">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <img src="imgs/ans.png" alt="Instagram">
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

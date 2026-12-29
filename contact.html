@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Ghadeer to start a design project: send a message, choose a service and describe your idea.">
+    <title>Contact | Ghadeer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-contact">
+
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="index.html" class="logo"><span>Gh</span>adeer</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="aboutme.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active" aria-current="page">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-center">
+
+        <section class="contact-grid">
+            <div class="contact-side">
+                <div class="image-container">
+                    <img src="imgs/33.jpg" alt="Ghadeer Al-saedi">
+                </div>
+                <div class="contact-info">
+                    <h2>Prefer email?</h2>
+                    <a href="mailto:gadeeralaa1234@gmail.com">gadeeralaa1234@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <h2>Contact Form</h2>
+                        <form id="contact-form" action="#" method="post">
+                        <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name" autocomplete="name">
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email" autocomplete="email">
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service:</label>
+                        <select id="service" name="service">
+                            <option value="">General question</option>
+                            <option value="Photo Retouching">Photo Retouching</option>
+                            <option value="Background Manipulation">Background Manipulation</option>
+                            <option value="Basic Photo Editing">Basic Photo Editing</option>
+                            <option value="Advanced Retouching">Advanced Retouching</option>
+                            <option value="Digital Composition">Digital Composition</option>
+                            <option value="Color Grading">Color Grading</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" required maxlength="500" placeholder="Write your message here"></textarea>
+                        <span class="char-count" id="char-count" aria-hidden="true">0 / 500</span>
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit</button>
+                    <p class="form-msg" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="faq reveal">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>
+                    <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-1">
+                        Which services do you offer?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+                <div class="faq-answer" id="faq-1" hidden>
+                    <p>Photo retouching, background manipulation, basic and advanced photo editing, digital composition and color grading. You can see all of them on the Services page.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-2">
+                        Which tools do you work with?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+                <div class="faq-answer" id="faq-2" hidden>
+                    <p>I work with Adobe Photoshop, Illustrator, Figma and Adobe XD.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-3">
+                        How can I start a project with you?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+                <div class="faq-answer" id="faq-3" hidden>
+                    <p>Send a message with the form above, choose the service you need and describe your idea. I will reply to discuss the details.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-4">
+                        Can I ask for something that is not on the list?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+                <div class="faq-answer" id="faq-4" hidden>
+                    <p>Yes. Choose "General question" in the form and tell me what you have in mind.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p class="university-name">&copy; Alaqsa University: 2026 Ghadeer Al-Saedi</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <img src="imgs/fas.png" alt="Facebook">
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <img src="imgs/youtuoe.png" alt="YouTube">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <img src="imgs/ans.png" alt="Instagram">
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
